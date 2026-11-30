@@ -1,0 +1,62 @@
+[
+  { "group": "3D & Graphics", "items": [
+    ["threejs", "Three.js", "skill:ThreeJS"],
+    ["r3f", "React Three Fiber", "text:R3F"],
+    ["webgl", "WebGL", "text:WebGL"],
+    ["glsl", "GLSL shaders", "text:GLSL"],
+    ["gsap", "GSAP", "text:GSAP"],
+    ["blender", "Blender", "skill:Blender"]
+  ]},
+  { "group": "Frontend", "items": [
+    ["html", "HTML5", "skill:HTML"],
+    ["css", "CSS3", "skill:CSS"],
+    ["sass", "SCSS / Sass", "skill:Sass"],
+    ["javascript", "JavaScript", "skill:JavaScript"],
+    ["typescript", "TypeScript", "skill:TypeScript"],
+    ["react", "React", "skill:React"],
+    ["redux", "Redux", "skill:Redux"],
+    ["nextjs", "Next.js", "skill:NextJS"],
+    ["materialui", "Material UI", "skill:MaterialUI"],
+    ["bootstrap", "Bootstrap", "skill:Bootstrap"],
+    ["jquery", "jQuery", "skill:JQuery"],
+    ["axios", "Axios", "si:siAxios"],
+    ["i18next", "i18next", "si:siI18next"]
+  ]},
+  { "group": "Backend & CMS", "items": [
+    ["nodejs", "Node.js", "skill:NodeJS"],
+    ["express", "Express.js", "skill:ExpressJS"],
+    ["mongodb", "MongoDB", "skill:MongoDB"],
+    ["mongoose", "Mongoose", "si:siMongoose"],
+    ["firebase", "Firebase", "skill:Firebase"],
+    ["wordpress", "WordPress", "skill:Wordpress"],
+    ["php", "PHP", "skill:PHP"],
+    ["laravel", "Laravel", "skill:Laravel"]
+  ]},
+  { "group": "Build & Tools", "items": [
+    ["vite", "Vite", "skill:Vite"],
+    ["webpack", "Webpack", "skill:Webpack"],
+    ["gulp", "Gulp", "skill:Gulp"],
+    ["git", "Git", "skill:Git"],
+    ["github", "GitHub", "skill:Github"],
+    ["gitlab", "GitLab", "skill:GitLab"],
+    ["bitbucket", "Bitbucket", "skill:BitBucket"],
+    ["docker", "Docker", "skill:Docker"]
+  ]},
+  { "group": "Analytics", "items": [
+    ["gtm", "Google Tag Manager", "si:siGoogletagmanager"],
+    ["ga", "Google Analytics (UA, GA4)", "si:siGoogleanalytics"],
+    ["hotjar", "Hotjar", "si:siHotjar"]
+  ]},
+  { "group": "Design & Animation", "items": [
+    ["figma", "Figma", "skill:Figma"],
+    ["photoshop", "Adobe Photoshop", "skill:Photoshop"],
+    ["illustrator", "Adobe Illustrator", "skill:Illustrator"],
+    ["aftereffects", "Adobe After Effects", "skill:AfterEffects"],
+    ["davinci", "DaVinci Resolve", "si:siDavinciresolve"]
+  ]},
+  { "group": "AI workflow", "items": [
+    ["claude", "Claude Code · Claude Design", "si:siClaude"],
+    ["cursor", "Cursor", "si:siCursor"],
+    ["gemini", "Gemini", "si:siGooglegemini"]
+  ]}
+]

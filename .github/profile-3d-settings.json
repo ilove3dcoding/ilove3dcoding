@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-3d-plum.svg",
+  "backgroundColor": "#2a1428",
+  "foregroundColor": "#fbf1e6",
+  "strongColor": "#ff3cb4",
+  "weakColor": "#b878b8",
+  "radarColor": "#ff3cb4",
+  "growingAnimation": true,
+  "contribColors": ["#4a2544", "#7e3c75", "#b878b8", "#e2b3dd", "#ff3cb4"]
+}
