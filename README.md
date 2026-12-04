@@ -54,7 +54,7 @@
 ## 🚀 Featured 3D projects
 
 <p align="center">
-  <a href="https://github.com/ilove3dcoding/cozy-room" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=isometric-room-builder&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12&v=2" alt="cozy-room" width="49%"/></a>
+  <a href="https://github.com/ilove3dcoding/isometric-room-builder" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=isometric-room-builder&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12&v=3" alt="cozy-room" width="49%"/></a>
   <a href="https://github.com/ilove3dcoding/marble-game" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=marble-game&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="marble-game" width="49%"/></a>
   <a href="https://github.com/ilove3dcoding/gpgpu-flow-field-particles" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=gpgpu-flow-field-particles&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="gpgpu-flow-field-particles" width="49%"/></a>
   <a href="https://github.com/ilove3dcoding/magic-portal" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=magic-portal&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="magic-portal" width="49%"/></a>
