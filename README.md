@@ -54,13 +54,13 @@
 ## 🚀 Featured 3D projects
 
 <p align="center">
-  <a href="https://github.com/ilove3dcoding/cozy-room"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=cozy-room&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="cozy-room" width="49%"/></a>
-  <a href="https://github.com/ilove3dcoding/marble-game"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=marble-game&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12&v=2" alt="marble-game" width="49%"/></a>
-  <a href="https://github.com/ilove3dcoding/gpgpu-flow-field-particles"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=gpgpu-flow-field-particles&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="gpgpu-flow-field-particles" width="49%"/></a>
-  <a href="https://github.com/ilove3dcoding/magic-portal"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=magic-portal&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="magic-portal" width="49%"/></a>
+  <a href="https://github.com/ilove3dcoding/cozy-room" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=isometric-room-builder&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12&v=2" alt="cozy-room" width="49%"/></a>
+  <a href="https://github.com/ilove3dcoding/marble-game" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=marble-game&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="marble-game" width="49%"/></a>
+  <a href="https://github.com/ilove3dcoding/gpgpu-flow-field-particles" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=gpgpu-flow-field-particles&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="gpgpu-flow-field-particles" width="49%"/></a>
+  <a href="https://github.com/ilove3dcoding/magic-portal" target="_blank"><img src="https://github-stats-extended.vercel.app/api/pin/?username=ilove3dcoding&repo=magic-portal&bg_color=2a1428&title_color=ff3cb4&text_color=fbf1e6&icon_color=b878b8&hide_border=true&border_radius=12" alt="magic-portal" width="49%"/></a>
 </p>
 
-**More projects:** <a href="https://github.com/ilove3dcoding/particles-cursor-animation" target="_blank">Particles cursor animation</a> (Three.js, GLSL) · <a href="https://gthiring.com" target="_blank">GTHiring</a> (Three.js, WordPress, custom design) · <a href="https://compmusic.com.ua/" target="_blank">Comp music</a> (WordPress, custom design) · <a href="https://kurator.ua" target="_blank">Kurator</a> (WordPress)
+**More projects:** <a href="https://ilove3dcoding.github.io/cozy-room/" target="_blank">Cozy room</a> (React Three Fiber) · <a href="https://github.com/ilove3dcoding/particles-cursor-animation" target="_blank">Particles cursor animation</a> (Three.js, GLSL) · <a href="https://gthiring.com" target="_blank">GTHiring</a> (Three.js, WordPress, custom design) · <a href="https://compmusic.com.ua/" target="_blank">Comp music</a> (WordPress, custom design) · <a href="https://kurator.ua" target="_blank">Kurator</a> (WordPress)
 
 ## 📊 GitHub activity
 
